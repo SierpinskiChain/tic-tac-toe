@@ -69,12 +69,12 @@ bun run deploy                 # build (static export) + fractal deploy out --na
 rm -rf out && next build && npx @sierpinskichain/fractal deploy out --name tic-tac-toe --no-build
 ```
 
-The site is live at `https://tic-tac-toe.spcapp.net` (first publish costs
+The site is live at `https://tic-tac-toe.spcapp.dev` (first publish costs
 5 SPC for the first month; `fractal site renew tic-tac-toe` extends it).
 
 ### Changing the site name
 
-`--name tic-tac-toe` is the Fractal site name → `tic-tac-toe.spcapp.net`.
+`--name tic-tac-toe` is the Fractal site name → `tic-tac-toe.spcapp.dev`.
 Use `--name <your-app>` for your own site (the first publish for a new name
 charges the 5 SPC site fee). Update the footer in `src/app/page.tsx` and the
 comment in `src/lib/chain.ts` if you want to show your own host name.

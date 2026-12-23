@@ -2,7 +2,7 @@
 
 A tiny, real app on **SierpinskiChain**: play tic-tac-toe, and every finished
 game is verified and logged in a **WASM smart contract**. The site is a static
-Next.js export hosted on **Fractal** at <https://tic-tac-toe.spcapp.net>.
+Next.js export hosted on **Fractal** at <https://tic-tac-toe.spcapp.dev>.
 
 It is meant as a **starting point** for anyone building on SierpinskiChain:
 
@@ -37,7 +37,7 @@ It is meant as a **starting point** for anyone building on SierpinskiChain:
 
 - **Reading** is public: `queryContract { contract_address, key }` for `total`
   and `w:<n>` via the same-origin RPC proxy `/api/rpc` on the site host
-  (`https://tic-tac-toe.spcapp.net/api/rpc/rpc`). The proxy injects the node
+  (`https://tic-tac-toe.spcapp.dev/api/rpc/rpc`). The proxy injects the node
   bearer server-side; the browser never holds a token.
 - **Writing** is signed by the caller: `callContract { contract_address, method:
   "record", args, caller, caller_principal, caller_pubkey, caller_signature,

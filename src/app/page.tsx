@@ -460,7 +460,7 @@ export default function Home() {
 
       <footer className="flex flex-col gap-2 pb-6 text-xs text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
         <span>
-          Hosted on Fractal — <span className="font-mono">tic-tac-toe.spcapp.net</span>
+          Hosted on Fractal — <span className="font-mono">tic-tac-toe.spcapp.dev</span>
         </span>
         <span>
           RPC via same-origin <span className="font-mono">/api/rpc</span> → Sierpinski testnet

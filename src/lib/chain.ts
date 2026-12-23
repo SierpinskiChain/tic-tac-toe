@@ -1,7 +1,7 @@
 /**
  * Chain wiring for the TicTacToe app.
  *
- * The site is a static export on Fractal (`https://tic-tac-toe.spcapp.net`).
+ * The site is a static export on Fractal (`https://tic-tac-toe.spcapp.dev`).
  * RPC goes same-origin to `/api/rpc` — the `fractal-host` Worker forwards that
  * path for site hosts to the Fractal RPC proxy (which injects the node bearer
  * and allow-lists the methods). No token lives in the browser.
